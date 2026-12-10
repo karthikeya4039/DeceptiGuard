@@ -34,10 +34,10 @@ cd android-app
 ## 5. Four-Member Team & Responsibilities
 | Member | Name & Registration No. | Assigned Modules & Responsibilities |
 | :--- | :--- | :--- |
-| Member 1 | [Name 1] ([Reg No 1]) | Core state & storage (ThreatRepository, Room DB), Jetpack Compose UI, independent SMS/WhatsApp toggles, and alert flows |
-| Member 2 | [Name 2] ([Reg No 2]) | SMS & notification capture (SmsReceiver, RcsNotificationListenerService), duplicate message suppression, BootReceiver, and ShieldForegroundService |
-| Member 3 | [Name 3] ([Reg No 3]) | Privacy redaction (PiiSanitizer), ThreatAnalyzer, LocalHeuristics, FastAPI backend (main.py), and pytest tests |
-| Member 4 | [Name 4] ([Reg No 4]) | Visual/screen & call modules (ImageScannerEngine, FloatingScannerService, ScreenCaptureActivity, VoiceCallGuard), Gradle setup, and QA |
+| Member 1 | [Venkata Srinivas Bavireddy] ([12303940]) | Core state & storage (ThreatRepository, Room DB), Jetpack Compose UI, independent SMS/WhatsApp toggles, and alert flows |
+| Member 2 | [Godasi Dinesh Satya Sivaram] ([12309598]) | SMS & notification capture (SmsReceiver, RcsNotificationListenerService), duplicate message suppression, BootReceiver, and ShieldForegroundService |
+| Member 3 | [Musunuri J S V V Karthikeya] ([12310189]) | Privacy redaction (PiiSanitizer), ThreatAnalyzer, LocalHeuristics, FastAPI backend (main.py), and pytest tests |
+| Member 4 | [Peddi Vardhan] ([12321808]) | Visual/screen & call modules (ImageScannerEngine, FloatingScannerService, ScreenCaptureActivity, VoiceCallGuard), Gradle setup, and QA |
 
 ## 6. Current Status & Notes
 - Core Android and FastAPI analysis workflows, Room persistence, deduplication, and whitelisting are implemented.
